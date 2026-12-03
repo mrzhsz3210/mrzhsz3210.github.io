@@ -1,0 +1,16 @@
+.archive-page [hidden]{display:none}
+.archive-page .archive-search{display:grid;grid-template-columns:minmax(0,2.5fr) minmax(9rem,1fr);gap:18px;margin:30px 0 12px}
+.archive-page .archive-search[hidden]{display:none}
+.archive-search label{display:grid;gap:6px;font:0.9rem/1.6 var(--sans);color:var(--muted)}
+.archive-search input,.archive-search select{box-sizing:border-box;width:100%;height:46px;min-width:0;padding:0 12px;border:1px solid #716955;border-radius:2px;background:#24221f;color:var(--ink);font:1rem/1.4 var(--sans)}
+.archive-search input::placeholder{color:#c1baad}
+.archive-search input:focus-visible,.archive-search select:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.archive-page .result-count,.archive-page .search-preview{color:var(--muted);font:.9rem/1.7 var(--sans)}
+.archive-page .catalogue-group ul{list-style:none;padding:0}
+.archive-page .catalogue-group li{margin:0;border-bottom:1px solid var(--line)}
+.archive-page .catalogue-group a{display:block;min-height:44px;padding:10px 0;color:var(--ink)}
+.archive-page .catalogue-group a:hover{text-decoration:underline;text-underline-offset:4px;color:var(--gold)}
+.archive-page .search-preview{margin:0 0 12px}
+.long-epigraph{margin:26px 0 36px;padding-left:clamp(14px,3vw,30px);border-left:1px solid var(--gold)}
+.long-epigraph p{margin:1.4em 0}
+@media(max-width:540px){.archive-page .archive-search{grid-template-columns:1fr;gap:10px}}

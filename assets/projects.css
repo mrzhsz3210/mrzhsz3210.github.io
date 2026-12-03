@@ -1,0 +1,77 @@
+.project-view {
+  --accent: #d1bde3;
+  --panel: #232126;
+  --line-soft: #48434d;
+}
+.research-case { --accent: #b9cfdb; --panel: #21292c; --line-soft: #465055 }
+.project-view .eyebrow { color: var(--accent) }
+.project-view .lead { max-width: 39em; font-size: clamp(1.07rem, 2.2vw, 1.3rem) }
+.project-view .back { display: inline-flex; min-height: 44px; color: var(--accent) }
+.project-view a:hover,.project-view a:focus-visible { text-underline-offset: .2em }
+.project-view .workflow {
+  margin: 1.2rem 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: .8rem;
+}
+.project-view .workflow li { margin: 0; border-inline-start: 2px solid var(--line-soft); padding: .2em 0 .2em 1.1rem }
+.project-view .workflow strong { color: var(--accent) }
+.project-view .definition-list { margin: 1.2rem 0; display: grid; gap: .5rem }
+.project-view .definition-list div { display: grid; grid-template-columns: 3.5em 1fr; gap: 1rem }
+.project-view .definition-list dt { color: var(--accent) }
+.project-view .project-links { border-block: 1px solid var(--line-soft); padding-block: 14px; gap: 12px 28px }
+.project-view .project-links a { color: var(--accent) }
+.project-shelf { display: grid; grid-template-columns: 1fr 1fr; gap: 18px }
+.work-card { display: block; overflow: hidden; border: 1px solid var(--line-soft); background: #222122 }
+.work-card:hover,.work-card:focus-visible { border-color: var(--accent) }
+.work-preview { display: grid; place-items: center; height: 210px; border-bottom: 1px solid var(--line-soft) }
+.memory-preview { position: relative; background: #35352f; padding: 28px }
+.pref-note { padding: 16px 20px; background: #e8decd; color: #3e3730; line-height: 1.6; font-size: 1.05rem; transform: rotate(-4deg) }
+.diary-slip { position: absolute; margin: 69px 0 0 110px; padding: 4px 9px; border: 1px solid #a18c70; background: #403932; color: #e4d4bc; font-size: .85rem }
+.pet-preview { background: #36313c }
+.pet-preview img { width: 178px; height: 178px; object-fit: contain; align-self: end; margin-bottom: 12px }
+.work-caption { padding: clamp(16px, 3vw, 27px) }
+.project-view .work-caption h2 { margin-bottom: .6rem; line-height: 1.3 }
+.work-caption p { color: #d2c9c0 }
+.work-caption span { display: inline-block; margin-top: 21px; padding-bottom: 3px; border-bottom: 1px solid currentColor; color: var(--accent); font: .9rem/1.6 var(--sans) }
+.caseflow { display: grid; grid-template-columns: 1fr auto; gap: 24px }
+.app-prototype { align-self: start; margin: 0; padding: 22px; text-align: center; background: var(--panel); border: 1px solid var(--line-soft) }
+.app-prototype img { display: block; max-width: 100%; height: auto; margin: 0 auto }
+.app-prototype figcaption { font: .8rem/1.5 var(--sans) }
+.kimi-project [data-mood-demo] { --wine: #d4b7ec; --quiet: #d1c8c2; --line: #56515a }
+.mood-stage { display: grid; grid-template-columns: minmax(140px, .66fr) 1fr; gap: clamp(18px, 4vw, 42px); align-items: center; padding-block: 20px }
+.mood-visual { text-align: center; background: var(--panel); border: 1px solid var(--line-soft); padding: 15px }
+.mood-visual img { display: block; width: min(100%, 204px); height: auto; margin-inline: auto; aspect-ratio: 1; object-fit: contain }
+.mood-visual figcaption { margin-top: 6px; font-size: .95rem }
+.mood-score { display: grid; grid-template-columns: 2.5em 1fr 4ch; align-items: center; gap: 12px; padding-block: 3px }
+.mood-score meter { width: 100%; height: 1rem; accent-color: var(--accent) }
+.kimi-project meter::-webkit-meter-optimum-value { background: var(--accent) }
+.mood-events { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: 14px }
+.kimi-project button { min-height: 44px; border: 1px solid #746c7b; background: #26242a; padding: 6px 14px; color: #eee9e4; cursor: pointer; font: .9rem/1.4 var(--sans) }
+.kimi-project button[aria-pressed=true] { color: #1f1c22; background: var(--accent); border-color: var(--accent) }
+.kimi-project .motion-button { margin-top: 10px }
+.kimi-project :is(button,input):focus-visible { outline: 3px solid var(--accent); outline-offset: 3px }
+.mood-options { border-block: 1px solid var(--line-soft); margin: 0 0 12px; padding: 10px 0 }
+.mood-options summary { padding: .7rem 0 }
+.slider-row { display: grid; grid-template-columns: 5em 1fr 6em; align-items: center; gap: 18px; min-height: 44px }
+.slider-row input { width: 100%; min-width: 0; margin: 0; accent-color: var(--accent); height: 40px }
+.slider-row output,.mood-score output { text-align: right; font-variant-numeric: tabular-nums }
+.mood-chart { display: block; width: 100%; height: 166px; background: var(--panel) }
+#chart-title { margin: 14px 0 8px }
+.chart-key { display: flex; gap: 20px; margin: 9px 0; color: var(--muted); font: .8rem/1.6 var(--sans) }
+.chart-key span::before { content: ""; display: inline-block; width: 18px; border-top: 2px solid var(--accent); margin-right: 7px; vertical-align: middle }
+.chart-key span+span::before { border-color: var(--quiet); border-top-style: dashed }
+.demo-feedback { min-height: 2em }
+.kimi-project section p a { text-decoration: underline; text-underline-offset: 3px }
+@media (max-width: 610px) {
+  .project-shelf,.caseflow,.mood-stage { grid-template-columns: 1fr }
+  .work-preview { height: 170px }
+  .pet-preview img { width: 145px; height: 145px }
+  .app-prototype { justify-self: start }
+  .mood-visual { display: grid; grid-template-columns: 112px 1fr; align-items: center; justify-items: center; gap: 4px 12px }
+  .mood-visual img { grid-row: 1/3; width: 112px }
+  .mood-visual figcaption { margin-top: 0; align-self: end }
+  .mood-visual .motion-button { align-self: start; margin-top: 0 }
+  .slider-row { grid-template-columns: 4.25em 1fr 4.5em; gap: 8px }
+}
