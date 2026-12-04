@@ -6,6 +6,8 @@
 .archive-search input::placeholder{color:#c1baad}
 .archive-search input:focus-visible,.archive-search select:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
 .archive-page .result-count,.archive-page .search-preview{color:var(--muted);font:.9rem/1.7 var(--sans)}
+.archive-group-head{display:flex;align-items:baseline;justify-content:space-between;gap:8px 16px;flex-wrap:wrap}
+.archive-page .archive-group-head .archive-country-index{display:inline-flex;align-items:center;padding:0;min-height:44px;color:var(--gold);font:.9rem/1.6 var(--sans);text-decoration:underline;text-underline-offset:4px}
 .archive-page .catalogue-group ul{list-style:none;padding:0}
 .archive-page .catalogue-group li{margin:0;border-bottom:1px solid var(--line)}
 .archive-page .catalogue-group a{display:block;min-height:44px;padding:10px 0;color:var(--ink)}

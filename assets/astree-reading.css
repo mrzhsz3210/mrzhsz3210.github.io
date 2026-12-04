@@ -1,0 +1,14 @@
+.astree-file article{font-size:clamp(1rem,1.3vw,1.18rem);line-height:1.88;overflow-wrap:anywhere}
+.astree-file article p,.astree-file article ul,.astree-file article ol{margin:1em 0}
+.astree-file article h2,.astree-file article h3,.astree-file article h4{margin:1.7em 0 .55em;line-height:1.45;scroll-margin-top:1.3rem}
+.astree-file article a,.astree-toc a{color:var(--gold);text-decoration:underline;text-underline-offset:.23em}
+.astree-file article blockquote{padding-left:1.1em;border-inline-start:2px solid var(--gold);margin:1.3em 0;color:var(--ink)}
+.astree-file article blockquote p{margin:.45em 0}
+.astree-table{margin:1.2rem 0 1.7rem;overflow-x:auto;max-width:100%;outline-offset:3px}
+.astree-table:focus-visible{outline:2px solid var(--gold)}
+.astree-table table{border-collapse:collapse;min-width:100%;font-size:.95em;line-height:1.65}
+.astree-table th,.astree-table td{padding:.5rem .75rem;text-align:start;vertical-align:top;border-bottom:1px solid var(--line);min-width:4.5em}
+.astree-table th{background:#28261f;font-weight:600;color:#eddbb6}
+.astree-toc{border-block:1px solid var(--line);margin-block:1.4rem}
+.astree-toc summary{padding:.7rem 0;color:var(--gold)}
+.astree-toc a{display:inline-block;margin:0 1em .5em 0;padding:.35em 0}
