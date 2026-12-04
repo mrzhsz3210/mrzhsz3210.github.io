@@ -2,14 +2,14 @@
 <html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#171716"><title>Kimi 娘桌宠 · CELE杨</title><link rel="icon" href="data:,"><link rel="stylesheet" href="assets/gallery.css"><script src="assets/menu.js" defer></script><link rel="stylesheet" href="assets/projects.css"><script src="assets/mood-demo.js" defer></script></head>
 <body class="reader"><a class="skip" href="#main">跳到正文</a><header class="bar"><div class="bar-inner"><a class="brand" href="index.html" aria-label="返回 CELE杨 首页"><i aria-hidden="true">C<span>Y</span></i><span>CELE杨</span></a><div class="bar-actions"><details class="menu"><summary><span class="menu-icon" aria-hidden="true"></span>全站菜单</summary>
-      <nav class="menu-list" aria-label="全站菜单"><a href="index.html">CELE杨 首页</a><a href="huilintong.html">研究与实践</a><a href="projects.html">产品与实验</a><a href="mundus.html">道阻且长 · 序幕</a><a href="mundus.html#regna">两国入口 · <span lang="la">Regna</span></a><a href="archivum.html">文献馆 · <span lang="la">Archivum</span></a></nav></details></div></div></header><main id="main" class="article project-view kimi-project">
-    <div class="eyebrow"><span class="rule"></span>产品与实验</div><h1>Kimi 娘桌宠</h1><p class="lead">住在桌面上的星空女仆。她会用动作反馈 Kimi Code 的任务状态，也会根据当前心情改变待机姿态和互动动作。</p><section aria-labelledby="demo-title" data-mood-demo="">
+<nav class="menu-list" aria-label="全站菜单"><a href="index.html">CELE杨 首页</a><a href="huilintong.html">研究与实践</a><a href="projects.html">产品与实验</a><a href="mundus.html">道阻且长 · 序幕</a><a href="mundus.html#regna">两国入口 · <span lang="la">Regna</span></a><a href="archivum.html">文献馆 · <span lang="la">Archivum</span></a></nav></details></div></div></header><main id="main" class="article project-view kimi-project">
+<div class="eyebrow"><span class="rule"></span>产品与实验</div><h1>Kimi 娘桌宠</h1><p class="lead">住在桌面上的星空女仆。她会用动作反馈 Kimi Code 的任务状态，也会根据当前心情改变待机姿态和互动动作。</p><section aria-labelledby="demo-title" data-mood-demo="">
 <h2 id="demo-title">同一件事，她会怎么反应？</h2>
 <p>选一个模拟事件，试着调节性格参数，看看四条心情轴和对应动作怎么变化。每次模拟从当前性格的心情基线开始，曲线同时画出桌面版的默认性格作对照。</p>
 <div class="mood-stage">
 <figure class="mood-visual">
 <img alt="" data-mood-image="" height="336" src="assets/pet/fear-still.webp" width="336"/>
-<figcaption data-mood-pose="">害怕待机</figcaption>
+<figcaption data-mood-pose="" aria-live="polite">害怕待机</figcaption>
 <button class="motion-button" data-motion="" type="button">播放动作</button></figure>
 <div>
 <div class="mood-score"><label for="score-joy">快乐</label><meter id="score-joy" max="10" min="1" value="3.25"></meter><output data-score="joy">3.25</output></div>
@@ -34,10 +34,10 @@
 <p id="chart-title"><strong>害怕随时间变化</strong></p>
 <canvas aria-describedby="demo-feedback" aria-labelledby="chart-title" class="mood-chart" height="166" role="img" width="560"></canvas>
 <div aria-label="图例" class="chart-key"><span>当前性格</span><span>默认性格</span></div>
-<p class="demo-feedback" id="demo-feedback" role="status"></p>
+<p class="demo-feedback" id="demo-feedback" role="status" aria-live="polite"></p>
 <noscript><p>启用 JavaScript 后可以操作这个演示。</p></noscript>
 </section>
-    <section>
+<section>
 <h2>从 AI 提案到动画</h2>
 <ol class="workflow">
 <li><strong>AI 提议</strong><p>对话后，模型可以提议调节快乐、生气、难过、害怕四条轴。</p></li>
