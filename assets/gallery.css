@@ -93,7 +93,7 @@ summary{cursor:pointer}.menu summary{gap:10px;list-style:none}.menu summary::-we
 .world-editions{background:#1b1b19;padding:clamp(36px,6vw,90px) var(--pad);scroll-margin-top:64px}
 .edition-wrap{max-width:1320px;margin:auto}.world-editions h2{font-size:clamp(25px,3vw,44px);margin-bottom:22px}
 .world-editions h2 i{color:var(--gold);font-size:.76em;margin-right:12px}
-.edition-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.edition-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
 .edition-link{position:relative;display:flex;flex-direction:column;align-items:flex-start;gap:8px;border:1px solid #605744;padding:clamp(18px,2.7vw,40px);background:#26231f;color:#f4edde}
 .edition-music{border-color:#756b58;background:#292721}
 .edition-kind,.edition-action{font:.85rem/1.5 var(--sans);color:var(--gold);letter-spacing:.06em}
