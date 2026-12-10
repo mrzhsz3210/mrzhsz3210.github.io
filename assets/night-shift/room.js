@@ -1,10 +1,11 @@
-import { renderExhibits } from './exhibits.js';
+import { renderExhibits } from './exhibits.js?v=2';
 import { mountPassage } from './passage.js';
 
 const byId = id => document.getElementById(id);
 const dialog = byId('play-window');
 const decoder = new TextDecoder();
 let lockerKey;
+let disposeGallery;
 let gameRequest;
 let unmount;
 let gameButton;
@@ -20,16 +21,32 @@ function preview(data) {
   return url;
 }
 
-async function readPacket(name, key, signal) {
+async function decryptPacket(name, key, signal) {
   const url = new URL('./' + name + '.bin', import.meta.url);
   const response = await fetch(url, {signal});
   if (!response.ok) throw new Error('fetch');
   const packet = new Uint8Array(await response.arrayBuffer());
   const additionalData = new TextEncoder().encode('quay/v1/' + name);
-  const plain = await crypto.subtle.decrypt({
+  return crypto.subtle.decrypt({
     name:'AES-GCM', iv:packet.slice(0, 12), additionalData
   }, key, packet.slice(12));
-  return decoder.decode(plain);
+}
+
+async function readPacket(name, key, signal) {
+  return decoder.decode(await decryptPacket(name, key, signal));
+}
+
+async function readShelf(key) {
+  if (typeof DecompressionStream !== 'function') return JSON.parse(await readPacket('shelf-v2',key));
+  const source = await decryptPacket('shelf-v2z',key);
+  const stream = new Blob([source]).stream().pipeThrough(new DecompressionStream('gzip'));
+  return JSON.parse(await new Response(stream).text());
+}
+
+async function loadPicture(id, signal) {
+  if (!/^[0-9a-f]{32}$/.test(id) || !lockerKey) throw new Error('invalid picture');
+  const bytes = await decryptPacket('art/' + id, lockerKey, signal);
+  return new Blob([bytes], {type:'image/webp'});
 }
 
 function element(tag, className, label) {
@@ -119,13 +136,13 @@ async function unlock(value) {
   try {
     const raw = bytesFromBase64(token.replace(/-/g,'+').replace(/_/g,'/') + '==');
     const key = await crypto.subtle.importKey('raw', raw, {name:'AES-GCM'}, false, ['decrypt']);
-    const manifest = JSON.parse(await readPacket('shelf', key));
+    const manifest = await readShelf(key);
     const covers = manifest.covers.map(preview);
-    const art = manifest.exhibits.map(item => ({...item, image:preview(item.image)}));
+    const art = manifest.exhibits;
     const cards = manifest.games.map((game, index) => gameCard(game, index, covers));
     byId('games').replaceChildren(...cards);
-    renderExhibits(byId('exhibits'), art);
     lockerKey = key;
+    disposeGallery = renderExhibits(byId('exhibits'), art, loadPicture, manifest.topics);
     byId('pickup').reset();
     byId('gate').hidden = true;
     byId('lock').hidden = false;
@@ -134,6 +151,8 @@ async function unlock(value) {
     byId('play-heading').focus({preventScroll:true});
     status.textContent = '';
   } catch (error) {
+    lockerKey = null;
+    disposeGallery?.();
     previews.splice(0).forEach(url => URL.revokeObjectURL(url));
     status.textContent = error.name === 'OperationError' ? '这张凭条没有对上，请检查取件码。' : '未能打开寄存柜，请检查网络并再试一次。';
   } finally {
@@ -146,6 +165,7 @@ byId('pickup').addEventListener('submit', event => {
   unlock(byId('code').value);
 });
 function relock() {
+  disposeGallery?.();
   lockerKey = null;
   closeStage();
   byId('collection').hidden = true;
