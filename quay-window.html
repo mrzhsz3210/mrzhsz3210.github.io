@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="robots" content="noindex,nofollow,noarchive">
+  <meta name="referrer" content="no-referrer">
+  <meta name="theme-color" content="#121b1b">
+  <title>夜班寄存处 · CELE杨</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="assets/night-shift/room.css">
+  <link rel="stylesheet" href="assets/night-shift/exhibits.css">
+  <script type="module" src="assets/night-shift/room.js"></script>
+</head>
+<body>
+  <a class="skip-room" href="#main">跳至正文</a>
+  <header class="top"><a href="index.html"><span aria-hidden="true">←</span> 返回作品馆</a><button id="lock" hidden type="button">锁上寄存柜</button></header>
+  <main id="main">
+    <header class="scene">
+      <div class="scene-copy">
+        <p class="sign" lang="en">Left Luggage</p>
+        <h1>夜班寄存处</h1>
+        <p id="byline">渡口已经打烊。凭取件码，还能打开这扇窗口。</p>
+      </div>
+    </header>
+    <div class="wrap">
+      <section id="gate" class="ticket" aria-labelledby="gate-title">
+        <div><h2 id="gate-title">取件窗口</h2><p>输入私人凭条上的取件码。</p></div>
+        <form id="pickup">
+          <label for="code">取件码</label>
+          <div class="input-row"><input type="password" id="code" required spellcheck="false" autocapitalize="none" autocomplete="off"><button class="primary" type="submit">开柜</button></div>
+          <p id="status" aria-live="polite"></p>
+        </form>
+        <noscript>请启用 JavaScript，以便在你的浏览器中打开寄存柜。</noscript>
+      </section>
+      <div id="collection" hidden>
+        <nav class="shelf-nav" aria-label="柜内目录"><a href="#play">游戏</a><a href="#art">角色底稿</a></nav>
+        <section id="play" aria-labelledby="play-heading"><h2 id="play-heading" tabindex="-1">游戏</h2><div class="games" id="games"></div></section>
+        <section id="art" aria-labelledby="art-heading"><h2 id="art-heading">角色底稿</h2><div id="exhibits"></div></section>
+      </div>
+    </div>
+  </main>
+  <dialog id="play-window" aria-labelledby="game-name">
+    <div class="play-bar"><strong id="game-name">游戏</strong><button id="exit-game" type="button">返回寄存处</button></div>
+    <p id="load-message" role="status"></p>
+    <div id="stage"></div>
+  </dialog>
+</body>
+</html>
