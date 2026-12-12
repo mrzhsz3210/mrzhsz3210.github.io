@@ -1,16 +1,158 @@
 <!doctype html>
-<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#171716"><title>产品与实验 · CELE杨</title><link rel="icon" href="data:,"><link rel="stylesheet" href="assets/gallery.css"><script src="assets/menu.js" defer></script><link rel="stylesheet" href="assets/projects.css"></head>
-<body class="reader"><a class="skip" href="#main">跳到正文</a><header class="bar"><div class="bar-inner"><a class="brand" href="index.html" aria-label="返回 CELE杨 首页"><i aria-hidden="true">C<span>Y</span></i><span>CELE杨</span></a><div class="bar-actions"><details class="menu"><summary><span class="menu-icon" aria-hidden="true"></span>全站菜单</summary>
-      <nav class="menu-list" aria-label="全站菜单"><a href="index.html">CELE杨 首页</a><a href="huilintong.html">研究与实践</a><a aria-current="page" href="projects.html">产品与实验</a><a href="mundus.html">道阻且长 · 序幕</a><a href="mundus.html#regna">两国入口 · <span lang="la">Regna</span></a><a href="archivum.html">文献馆 · <span lang="la">Archivum</span></a></nav></details></div></div></header><main id="main" class="article project-view projects-hub">
-    <div class="eyebrow"><span class="rule"></span><span lang="en">Products &amp; Experiments</span></div><h1>产品与实验</h1>
-    <div class="project-shelf">
-      <a class="work-card memory-card" href="astrbot.html">
-        <div class="work-preview memory-preview" aria-hidden="true"><div class="pref-note">“帮我读长文档时，<br>习惯先给我结论。”</div><div class="diary-slip">记忆日记</div></div>
-        <div class="work-caption"><h2>AstrBot 记忆日记</h2><p>把用户的偏好从一段对话带到下一段。</p><span>阅读项目案例</span></div>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>产品与实验 · CELE杨</title>
+  <meta name="description" content="CELE杨的产品与实验。记忆日记、房子、Kimi 娘桌宠、AuSM、《无用事务部》、白榆病娇系统，以及配套工具与文字游戏。">
+  <meta name="theme-color" content="#130f0d">
+  <link rel="icon" type="image/svg+xml" href="assets/atelier/cy.svg">
+  <link rel="stylesheet" href="assets/gallery.css">
+  <link rel="stylesheet" href="assets/atelier.css">
+  <link rel="stylesheet" href="assets/projects.css">
+  <script src="assets/menu.js" defer></script>
+</head>
+<body class="reader workshop">
+  <a class="skip" href="#main">跳到正文</a>
+  <header class="bar">
+    <div class="bar-inner">
+      <a class="brand" href="index.html" aria-label="返回 CELE杨 个人作品馆首页">
+        <img src="assets/atelier/cy.svg" width="54" height="54" alt="">个人作品馆
       </a>
-      <a class="work-card" href="kimi.html">
-        <div class="work-preview pet-preview" aria-hidden="true"><img src="assets/pet/idle-still.webp" width="336" height="336" alt=""></div>
-        <div class="work-caption"><h2>Kimi 娘桌宠</h2><p>选一次事件，观察性格怎样影响桌宠的反应。</p><span>打开互动试玩</span></div>
+      <nav class="mast" aria-label="主导航">
+        <a href="index.html">首页</a>
+        <a href="mundus.html">道阻且长</a>
+        <a href="projects.html" aria-current="page">产品与实验</a>
+        <a href="mundus.html#opera">文学与艺术</a>
+        <a href="archivum.html">文献馆</a>
+      </nav>
+      <div class="bar-actions">
+        <details class="menu">
+          <summary aria-label="全站菜单"><span class="menu-icon" aria-hidden="true"></span><span>全站菜单</span></summary>
+          <nav class="menu-list" aria-label="全站菜单">
+            <a href="index.html">CELE杨 首页</a>
+            <a href="mundus.html">道阻且长 · 序幕</a>
+            <a aria-current="page" href="projects.html">产品与实验</a>
+            <a href="mundus.html#regna">两国入口 · <span lang="la">Regna</span></a>
+            <a href="nolan-world.html">诺岚帝国</a>
+            <a href="astree.html">神圣阿斯特蕾王国</a>
+            <a href="mundus.html#opera">文学与艺术 · <span lang="la">Opera</span></a>
+            <a href="archivum.html">文献馆 · <span lang="la">Archivum</span></a>
+            <a href="huilintong.html">研究与实践</a>
+          </nav>
+        </details>
+      </div>
+    </div>
+  </header>
+  <main id="main" class="projects-hub wrap">
+    <header class="inventory-head">
+      <p class="eyebrow"><span class="rule"></span><span lang="en">Products &amp; Experiments</span></p>
+      <h1>产品与实验</h1>
+      <nav aria-label="本页索引">
+        <a href="#companions">记忆与陪伴</a>
+        <a href="#games">游戏与应用</a>
+        <a href="#notebook">草案与工具</a>
+      </nav>
+    </header>
+    <section id="companions" aria-labelledby="companions-head">
+      <div class="section-line">
+        <h2 id="companions-head">记忆与陪伴 <i lang="en">Companions</i></h2>
+      </div>
+      <div class="catalogue">
+        <a class="exhibit diary" href="astrbot.html">
+          <img src="assets/atelier/diary.webp" width="768" height="960" alt="">
+          <div>
+            <small>AstrBot 插件 · v0.7.12</small>
+            <h3>记忆日记</h3>
+            <p>窗口快满了，给下一次醒来的自己写封信。要是记岔了，还能回去翻当时的原话。</p>
+            <span class="text-link">读一封交接信<i class="arrow"></i></span>
+          </div>
+        </a>
+        <a class="exhibit house" href="house.html">
+          <img src="assets/atelier/house.webp" width="768" height="960" alt="">
+          <div>
+            <small>本地应用 · 开发中</small>
+            <h3>房子</h3>
+            <p>换个窗口、换个模型，屋里的人还认得你吗？每位住户的日记都跟着本人走。</p>
+            <span class="text-link">进屋看看<i class="arrow"></i></span>
+          </div>
+        </a>
+      </div>
+      <a class="pet-strip" href="kimi.html">
+        <img src="assets/pet/idle-still.webp" width="336" height="336" alt="" loading="lazy">
+        <div>
+          <small>Windows 桌宠 · v0.1.3</small>
+          <h3>Kimi 娘桌宠</h3>
+          <p>Kimi Code 在干活，她就捧起书。至于闲下来以后是坐是站，得看她的心情。</p>
+        </div>
+        <span class="text-link">试试她的脾气<i class="arrow"></i></span>
       </a>
-    </div></main></body></html>
+    </section>
+    <section id="games" aria-labelledby="games-head">
+      <div class="section-line">
+        <h2 id="games-head">游戏与应用 <i lang="en">Games &amp; Apps</i></h2>
+      </div>
+      <div class="catalogue games">
+        <article id="ministry">
+          <img class="panorama" src="assets/atelier/ministry.webp" width="680" height="226" alt="洛维恩办公桌上的来信和印章" loading="lazy">
+          <small>单机经营 · 浏览器与 Android</small>
+          <h3>无用事务部</h3>
+          <p>部长阁下，候办厅的长椅原可坐三人。入冬穿了大衣，只坐得下两个半。木匠申请八洛朗补齐这半个人。您批吗？</p>
+          <p>你在洛维恩上任，部里总共就八十洛朗。每天拆三至五封公文，批准、驳回、暂缓，或是退回补件。暂缓的案子明天一早还会回来。</p>
+          <nav class="project-links" aria-label="无用事务部">
+            <a href="https://mrzhsz3210.github.io/ministry-of-unnecessary-affairs/">浏览器开玩</a>
+            <a href="https://github.com/mrzhsz3210/ministry-of-unnecessary-affairs/releases/tag/v0.1.0">Android 测试版</a>
+            <a href="https://github.com/mrzhsz3210/ministry-of-unnecessary-affairs">源码</a>
+          </nav>
+        </article>
+        <article id="villa">
+          <img class="panorama" src="assets/atelier/villa.webp" width="680" height="382" alt="白榆温特家别墅的楼梯与门厅" loading="lazy">
+          <small>离线应用与回合制游戏 · v0.1.11</small>
+          <h3>白榆病娇系统</h3>
+          <p>楼梯上响起高跟鞋声。离天亮还有二十回合。是原地等她走远，还是趁现在找齐六件东西，从正门溜出去？</p>
+          <p>在「别墅」之外，我又给没药、零陵香和茴香加了两项差事。一个管娱乐应用的使用时间，一个记下戒烟情况。Android 上的应用管控需要本人授权。</p>
+          <nav class="project-links" aria-label="白榆病娇系统">
+            <a href="https://github.com/mrzhsz3210/white-elm-villa-system/releases/tag/v0.1.11">Android 测试版</a>
+            <a href="https://github.com/mrzhsz3210/white-elm-villa-system/blob/main/docs/terminal-dialogue.md">编写角色包</a>
+            <a href="https://github.com/mrzhsz3210/white-elm-villa-system">源码</a>
+          </nav>
+        </article>
+      </div>
+      <a class="variant" href="https://github.com/mrzhsz3210/white-elm-villa-chase-clean">
+        <img src="assets/atelier/elm.webp" width="292" height="292" loading="lazy" alt="">
+        <div>
+          <h3>白榆宅邸追逐游戏 <small>全年龄版 · Agent Skill</small></h3>
+          <p>想用文字跑一局？把主持用的 Skill 交给对话助手，输入「/开局」。三层楼、十九处房间和过道，隔着一扇窗也能绕路。</p>
+        </div>
+        <i class="arrow"></i>
+      </a>
+    </section>
+    <section id="notebook" aria-labelledby="notebook-head">
+      <div class="section-line">
+        <h2 id="notebook-head">草案与工具 <i lang="en">Notes &amp; Tools</i></h2>
+      </div>
+      <a class="reference" href="ausm.html">
+        <div>
+          <small>公开技术草案 · v0.1</small>
+          <h3>AuSM 自传快照记忆</h3>
+          <p>一句“今天赶时间”怎么就成了“这个人永远喜欢短答案”？看一条误读的偏好怎样被纠正。</p>
+        </div>
+        <span class="text-link">翻看草案<i class="arrow"></i></span>
+      </a>
+      <a class="reference" href="https://github.com/mrzhsz3210/memory-diary-repair">
+        <div>
+          <small>离线命令行工具 · Python</small>
+          <h3>记忆日记修复工具</h3>
+          <p>日记本和登记册对不上时，先做只读检查。可恢复回收站里的日记，也可以按日期合并两本日记。</p>
+        </div>
+        <span class="text-link">查看仓库<i class="arrow"></i></span>
+      </a>
+    </section>
+  </main>
+  <footer class="colophon wrap">
+    <a href="index.html" lang="en">CELE YANG</a>
+    <i aria-hidden="true"></i>
+    <nav aria-label="页脚"><a href="index.html">回到首页</a><a href="#main">回到页首 ↑</a></nav>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="#d8b475">
+  <defs>
+    <path id="leaf" d="M0 0Q-2-7-12-11Q-9-2 0 0M1-1Q9-5 9-15Q2-10 1-1"/>
+    <g id="sprig">
+      <path d="M56 92C19 84 4 51 21 23" fill="none" stroke="#d8b475" stroke-width="1.8"/>
+      <path d="M19 27Q17 17 32 10Q28 21 19 27"/>
+      <use href="#leaf" transform="translate(16 38) rotate(19) scale(.86)"/>
+      <use href="#leaf" transform="translate(15 49) rotate(1) scale(.9)"/>
+      <use href="#leaf" transform="translate(18 60) rotate(-18)"/>
+      <use href="#leaf" transform="translate(24 70) rotate(-28)"/>
+      <use href="#leaf" transform="translate(33 79) rotate(-42)"/>
+      <use href="#leaf" transform="translate(44 86) rotate(-54)"/>
+    </g>
+  </defs>
+  <use href="#sprig"/><use href="#sprig" transform="translate(100 0) scale(-1 1)"/>
+  <path d="M50 3l1.7 7L59 12l-7.3 1.7L50 21l-1.7-7.3L41 12l7.3-2z"/>
+  <path d="M64 25l-1.7 14h-1.6C59 27 52 25 47 26c-13 2-16 26-10 34 5 7 15 5 23-4l1 1C54 68 43 70 34 65c-12-7-9-28 3-37 7-5 16-6 23-2l3-2Z"/>
+  <path d="M41 34h17v1.5c-5 0-5 1-4 4l6 14 10-14q2-4-4-4V34h13v1.5q-4 0-7 5L61 56l-2 12q-1 6 5 6v1.5H45V74q6 0 7-6l2-12-7-16q-2-5-6-5z"/>
+</svg>

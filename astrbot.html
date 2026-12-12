@@ -1,26 +1,90 @@
 <!doctype html>
-<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#171716"><title>AstrBot 记忆日记 · CELE杨</title><link rel="icon" href="data:,"><link rel="stylesheet" href="assets/gallery.css"><script src="assets/menu.js" defer></script><link rel="stylesheet" href="assets/projects.css"></head>
-<body class="reader"><a class="skip" href="#main">跳到正文</a><header class="bar"><div class="bar-inner"><a class="brand" href="index.html" aria-label="返回 CELE杨 首页"><i aria-hidden="true">C<span>Y</span></i><span>CELE杨</span></a><div class="bar-actions"><details class="menu"><summary><span class="menu-icon" aria-hidden="true"></span>全站菜单</summary>
-      <nav class="menu-list" aria-label="全站菜单"><a href="index.html">CELE杨 首页</a><a href="huilintong.html">研究与实践</a><a href="projects.html">产品与实验</a><a href="mundus.html">道阻且长 · 序幕</a><a href="mundus.html#regna">两国入口 · <span lang="la">Regna</span></a><a href="archivum.html">文献馆 · <span lang="la">Archivum</span></a></nav></details></div></div></header><main id="main" class="article project-view memory-case">
-    <div class="eyebrow"><span class="rule"></span>产品与实验</div><h1>AstrBot 记忆日记</h1><p class="lead">让机器人在开启一段新对话时，还能用上此前记下的用户偏好、评价和叮嘱。</p>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AstrBot 记忆日记 · CELE杨</title>
+  <meta name="description" content="致下一个失忆的自己。用最近日记和一封交接信衔接 AstrBot 新旧会话，按日期、场景和原话回查。">
+  <meta name="theme-color" content="#130f0d">
+  <link rel="icon" type="image/svg+xml" href="assets/atelier/cy.svg">
+  <link rel="stylesheet" href="assets/gallery.css">
+  <link rel="stylesheet" href="assets/atelier.css">
+  <link rel="stylesheet" href="assets/projects.css">
+  <script src="assets/menu.js" defer></script>
+</head>
+<body class="reader workshop">
+  <a class="skip" href="#main">跳到正文</a>
+  <header class="bar">
+    <div class="bar-inner">
+      <a class="brand" href="index.html" aria-label="返回 CELE杨 个人作品馆首页">
+        <img src="assets/atelier/cy.svg" width="54" height="54" alt="">个人作品馆
+      </a>
+      <nav class="mast" aria-label="主导航">
+        <a href="index.html">首页</a>
+        <a href="mundus.html">道阻且长</a>
+        <a href="projects.html" aria-current="true">产品与实验</a>
+        <a href="mundus.html#opera">文学与艺术</a>
+        <a href="archivum.html">文献馆</a>
+      </nav>
+      <div class="bar-actions">
+        <details class="menu">
+          <summary aria-label="全站菜单"><span class="menu-icon" aria-hidden="true"></span><span>全站菜单</span></summary>
+          <nav class="menu-list" aria-label="全站菜单">
+            <a href="index.html">CELE杨 首页</a>
+            <a href="mundus.html">道阻且长 · 序幕</a>
+            <a href="projects.html">产品与实验</a>
+            <a href="mundus.html#regna">两国入口 · <span lang="la">Regna</span></a>
+            <a href="nolan-world.html">诺岚帝国</a>
+            <a href="astree.html">神圣阿斯特蕾王国</a>
+            <a href="mundus.html#opera">文学与艺术 · <span lang="la">Opera</span></a>
+            <a href="archivum.html">文献馆 · <span lang="la">Archivum</span></a>
+            <a href="huilintong.html">研究与实践</a>
+          </nav>
+        </details>
+      </div>
+    </div>
+  </header>
+  <main id="main" class="article project-view memory-case">
+    <a class="eyebrow" href="projects.html#companions"><span class="rule"></span>记忆与陪伴</a>
+    <h1>AstrBot 记忆日记</h1>
+    <p class="edition">AstrBot 4.x 插件　·　v0.7.12</p>
+    <p class="lead">有时候，换个聊天窗口的代价，是把一段好不容易讲清楚的事从头再讲一遍。我给 AstrBot 做了本日记，又在扉页夹了一封可以改写的信。</p>
+    <figure class="stationery">
+      <img src="assets/atelier/diary.webp" width="768" height="960" alt="">
+      <blockquote class="manuscript">
+        <h2>致下一个失忆的自己</h2>
+        <p>昨天我们拆了木匠的那封信。部长手里还剩八十洛朗，木匠想拿走八个，给长椅补上半个人的座位。</p>
+        <p>他看完笑了半天。可别替他把公文批了。他说的是“明天再决定”。</p>
+      </blockquote>
+      <figcaption>交接信示例　·　借用了<a href="projects.html#ministry">《无用事务部》</a>的长椅案</figcaption>
+    </figure>
     <section>
-<h2>一次跨会话记忆</h2>
-<p>下面是一个演示用的例子。用户在一段对话里说，希望读长文档时先看到结论。隔天开启新对话，插件从日记中把这条偏好补进当前上下文。</p>
-<ol aria-label="记忆日记示例" class="workflow">
-<li><strong>上一段对话</strong><p>“帮我读这类长文档时，习惯先给我结论。”</p></li>
-<li><strong>记忆日记</strong><p>保存偏好：读长文档时先给结论，再补依据。</p></li>
-<li><strong>新会话</strong><p>再次收到文档时，机器人可以先给出摘要和结论。</p></li>
-</ol>
-</section><section>
-<h2>插件做了什么</h2>
-<dl class="definition-list">
-<div><dt>存档</dt><dd>把记忆日记按天归档，方便留住长期偏好与重要叮嘱。</dd></div>
-<div><dt>恢复</dt><dd>识别新上下文，在下一段对话里读回保存的记录。</dd></div>
-<div><dt>隔离</dt><dd>按用户隔离日记，考虑多个 AI 实例同时使用时的冲突。</dd></div>
-</dl>
-</section><div class="project-links">
-<a class="button" href="https://astrbotmemorydiary.ok.kimi.link/">阅读项目文档</a>
-<a class="button-outline" href="https://cloud.astrbot.app/plugin/mrzhsz3210/astrbot_plugin_memory_diary?tab=info">查看插件市场</a>
-<a class="button-outline" href="https://github.com/mrzhsz3210/astrbot_plugin_memory_diary">查看 GitHub 仓库</a>
-</div><a class="back" href="projects.html">返回产品与实验</a></main></body></html>
+      <h2>昨天写信，今天接着办</h2>
+      <ol class="workflow" aria-label="记忆日记示例">
+        <li><strong>先留原话</strong><p>说一声 <code>/记一下 明天再决定</code>，这句话会留作下次写日记的重点。再用 <code>/日记</code> 写下今天的事。</p></li>
+        <li><strong>换个窗口</strong><p>执行 <code>/reset</code> 后，下一句正常对话会带上交接信和最近的日记。默认读七天，范围可以改。</p></li>
+        <li><strong>记岔了就翻原卷</strong><p>到底批了没有？用 <code>/回忆 长椅</code> 找当时的日期、场景和原文片段。日记里的理解可以修正，旧话还在。</p></li>
+      </ol>
+    </section>
+    <section>
+      <h2>信里能带上什么</h2>
+      <p>日记按天归档，交接信只写下一次对话该知道的事。上下文快满时，插件会提醒你继续存档。打开可选的心情功能，喜怒哀惧会影响落笔的口吻，约定和日期照原话记录。</p>
+      <p>在 v0.7.12 里，我把用户特意叮嘱的原话单独留下。其他插件的共读进度、签到回复和房间活动也可以作为日记素材。来源列表默认留空，选用的活动摘要会随提示发给当前模型。</p>
+    </section>
+    <nav class="project-links" aria-label="记忆日记资料">
+      <a href="https://github.com/mrzhsz3210/astrbot_plugin_memory_diary/releases/tag/v0.7.12">v0.7.12 发布页</a>
+      <a href="https://astrbotmemorydiary.ok.kimi.link/">使用手册</a>
+      <a href="https://cloud.astrbot.app/plugin/mrzhsz3210/astrbot_plugin_memory_diary?tab=info">插件市场</a>
+      <a href="https://github.com/mrzhsz3210/astrbot_plugin_memory_diary">源码</a>
+      <a href="https://github.com/mrzhsz3210/memory-diary-repair">修复工具</a>
+      <a href="ausm.html">AuSM 技术草案</a>
+    </nav>
+    <a class="back" href="projects.html#companions">← 返回产品与实验</a>
+  </main>
+  <footer class="colophon wrap">
+    <a href="index.html" lang="en">CELE YANG</a>
+    <i aria-hidden="true"></i>
+    <nav aria-label="页脚"><a href="projects.html">产品与实验</a><a href="#main">回到页首 ↑</a></nav>
+  </footer>
+</body>
+</html>

@@ -30,3 +30,15 @@
  .book-cover{display:block}.book-map{margin:0;padding:0 24px 22px}.book-map img{max-height:210px;object-fit:contain;object-position:left}.book-map figcaption{text-align:left}
  .book-index ol{display:block}.contents-head{gap:8px;flex-wrap:wrap}.chapter{padding-block:18px 40px}.chapter-turn{gap:8px}.book-meta{font-size:.85rem}
 }
+
+
+/* The novel keeps a narrow measure and a centred chapter opening. */
+.fiction-site .book-cover {background:linear-gradient(122deg,#391c19,#1b1312),url("atelier/grain.svg"); border-block:3px double #83623f}
+.fiction-site .chapter-top,.fiction-site .chapter-turn,.fiction-site .book-meta,.book-cover .book-meta,.book-index li small {font:1rem/1.65 var(--serif); letter-spacing:.04em}
+.chapter>header {text-align:center}
+.chapter>header::after {content:""; display:block; height:26px; width:158px; margin:20px auto 30px; background:url("atelier/printer.svg") center/contain no-repeat}
+.chapter>header h1 {letter-spacing:.065em; text-wrap:balance; font-size:clamp(26px,3.25vw,48px)}
+.fiction-prose p {line-height:2.02; letter-spacing:.025em}
+.chapter .fiction-prose .dateline {font-style:italic; letter-spacing:.05em}
+.book-index li a {font-size:clamp(16px,1.26vw,20px)}
+@media (max-width:450px) {.chapter .chapter-top,.chapter .chapter-turn,.book-index li small {font-size:.93rem}}

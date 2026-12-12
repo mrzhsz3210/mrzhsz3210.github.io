@@ -45,3 +45,24 @@
 .song-translation p{margin:0;overflow-wrap:anywhere}
 @media(max-width:620px){.song-translation{grid-template-columns:1fr}}
 
+
+
+/* Typesetting for both series of country essays. */
+.national-page {background:var(--bg) url("atelier/grain.svg"); color:var(--ink)}
+.reading {--leaf:#cea974}
+.reading[data-realm="astree"] {--leaf:#cec0e3}
+.reading .book-crumb {font:1.02rem/1.7 var(--serif); color:var(--leaf); letter-spacing:.05em}
+.reading .book-crumb a {color:inherit}
+.reading .reading-header {border-bottom:3px double var(--line); padding-bottom:26px; margin-bottom:26px}
+.reading .reading-header h1 {letter-spacing:.04em; text-wrap:balance; line-height:1.35; margin:19px 0 9px}
+.reading h2 {color:var(--leaf); letter-spacing:.035em}
+.reading h3 {font-weight:500}
+.reading article p,.reading section p {letter-spacing:.02em}
+.reading .work-quote,.reading .verse {border-color:var(--leaf); padding:3px 0 3px 22px}
+.reading .astree-toc {border-top:0; margin-top:-18px; color:var(--leaf)}
+.reading .book-nav a,.reading .song-stanza h3 span {font-family:var(--serif)}
+.reading .book-name {color:var(--leaf)}
+@media (max-width:540px) {
+  .reading .reading-header h1 {font-size:clamp(27px,7.2vw,35px)}
+  .reading section h2,.reading article h2 {font-size:1.37rem}
+}

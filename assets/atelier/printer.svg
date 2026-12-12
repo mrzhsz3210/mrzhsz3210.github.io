@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 38" fill="#c8a267">
+  <defs>
+    <g id="foliate">
+      <path d="M0 19h48m-24 0c17 0 15-7 27-7 9 0 11 9 5 9-4 0-4-4-2-4m-5 1c12 2 17 10 32 9 13-1 14-16 8-16-8 0-4 10 1 6m-24 6q21-9 34-4" stroke="#c8a267" stroke-width="1" fill="none"/>
+      <path d="M13 19l5-2 5 2-5 2zM57 16q6-3 14 3-5-11-14-3M75 20q-9-10-7-14c11 4 10 10 7 14m-5 6q-9 6-16 1 5-4 16-1M86 23q-5-6-13 0 5 4 13 0m13-8q-8-5-7-10 9 3 7 10m-4 9q-4 9-12 9 2-6 12-9"/>
+      <circle cx="38" cy="13" r="1.35"/><circle cx="60" cy="9" r="1.4"/><circle cx="100" cy="26" r="1.5"/>
+    </g>
+  </defs>
+  <use href="#foliate"/><use href="#foliate" transform="translate(220 0) scale(-1 1)"/>
+  <path d="M110 0q1 17 14 19-13 2-14 19-1-17-14-19Q109 17 110 0zm0 11-3 8 3 8 3-8z" fill-rule="evenodd"/>
+</svg>

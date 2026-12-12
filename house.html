@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>房子 · House · CELE杨</title>
+  <meta name="description" content="本地优先的 AI 住户系统。看看书桌、钟、窗户和床怎样参与一段对话，以及角色的经历和日记怎样保存。">
+  <meta name="theme-color" content="#130f0d">
+  <link rel="icon" type="image/svg+xml" href="assets/atelier/cy.svg">
+  <link rel="stylesheet" href="assets/gallery.css">
+  <link rel="stylesheet" href="assets/atelier.css">
+  <link rel="stylesheet" href="assets/projects.css">
+  <script src="assets/menu.js" defer></script>
+</head>
+<body class="reader workshop">
+  <a class="skip" href="#main">跳到正文</a>
+  <header class="bar">
+    <div class="bar-inner">
+      <a class="brand" href="index.html" aria-label="返回 CELE杨 个人作品馆首页">
+        <img src="assets/atelier/cy.svg" width="54" height="54" alt="">个人作品馆
+      </a>
+      <nav class="mast" aria-label="主导航">
+        <a href="index.html">首页</a>
+        <a href="mundus.html">道阻且长</a>
+        <a href="projects.html" aria-current="true">产品与实验</a>
+        <a href="mundus.html#opera">文学与艺术</a>
+        <a href="archivum.html">文献馆</a>
+      </nav>
+      <div class="bar-actions">
+        <details class="menu">
+          <summary aria-label="全站菜单"><span class="menu-icon" aria-hidden="true"></span><span>全站菜单</span></summary>
+          <nav class="menu-list" aria-label="全站菜单">
+            <a href="index.html">CELE杨 首页</a>
+            <a href="mundus.html">道阻且长 · 序幕</a>
+            <a href="projects.html">产品与实验</a>
+            <a href="mundus.html#regna">两国入口 · <span lang="la">Regna</span></a>
+            <a href="nolan-world.html">诺岚帝国</a>
+            <a href="astree.html">神圣阿斯特蕾王国</a>
+            <a href="mundus.html#opera">文学与艺术 · <span lang="la">Opera</span></a>
+            <a href="archivum.html">文献馆 · <span lang="la">Archivum</span></a>
+            <a href="huilintong.html">研究与实践</a>
+          </nav>
+        </details>
+      </div>
+    </div>
+  </header>
+  <main id="main" class="article project-view house-case">
+    <a class="eyebrow" href="projects.html#companions"><span class="rule"></span>记忆与陪伴</a>
+    <h1>房子 <i lang="en">House</i></h1>
+    <p class="edition">本地优先的 AI 住户系统　·　开发中</p>
+    <p class="lead">我想给每位住户一把自己的钥匙。哪怕换个窗口、换个模型，也能回到同一间屋，接着讲昨天没讲完的事。</p>
+    <fieldset class="dollhouse">
+      <legend>小屋里的四件家具</legend>
+      <input type="radio" name="furniture" id="desk" aria-label="书桌" checked>
+      <input type="radio" name="furniture" id="clock" aria-label="座钟">
+      <input type="radio" name="furniture" id="window" aria-label="窗户">
+      <input type="radio" name="furniture" id="bed" aria-label="床">
+      <div class="model">
+        <img src="assets/atelier/house.webp" width="768" height="960" alt="一座敞开的木制小屋，卧室和书房在楼上，座钟与窗户在楼下。">
+        <label for="desk" title="书桌" aria-hidden="true">Ⅰ</label>
+        <label for="clock" title="座钟" aria-hidden="true">Ⅱ</label>
+        <label for="window" title="窗户" aria-hidden="true">Ⅲ</label>
+        <label for="bed" title="床" aria-hidden="true">Ⅳ</label>
+      </div>
+      <div class="guide">
+        <h2>小屋里的四件家具</h2>
+        <p>点一下图里的编号，看看住户能做什么。</p>
+        <div class="room-keys">
+          <label for="desk">书桌</label>
+          <label for="clock">座钟</label>
+          <label for="window">窗户</label>
+          <label for="bed">床</label>
+        </div>
+        <div class="room-notes" aria-live="polite">
+          <div class="desk-note"><h3>Ⅰ　书桌</h3><p>屋里有一张桌子。桌上放着哪本书，或者有没有电脑，得看住户的经历。程序只给了一张桌子。</p></div>
+          <div class="clock-note"><h3>Ⅱ　座钟</h3><p>钟走的是程序读到的实际时间。你可以给住户排日程，她可以讲讲自己在忙什么，谁也不能把钟拨快半个钟头。</p></div>
+          <div class="window-note"><h3>Ⅲ　窗户</h3><p>她可以倚着窗看雨。可你出门要不要带伞，还得另查天气。小屋里的一场雨，只能写进她的故事。</p></div>
+          <div class="bed-note"><h3>Ⅳ　床</h3><p>累了可以歇会儿，也能躺着消磨时间。住户说自己在睡觉，这段活动记在她名下，和你今天的日程分开存放。</p></div>
+        </div>
+      </div>
+    </fieldset>
+    <section>
+      <h2>谁说过，谁记得</h2>
+      <p>主人定的日程、程序读到的时间、住户讲的故事，各有各的出处。把小屋带进这一轮谈话，要由你来选。住户昨天说过的话，不会悄悄变成你今天给她的指令。</p>
+      <p>你可以选一天，给这位住户写日记。翻到某一段，还能回到它所依据的事件。住户有自己的编号，日记跟着人走，模型可以换。</p>
+    </section>
+    <section>
+      <h2>改主意也留一份底稿</h2>
+      <p>我把讨论角色设定的地方叫「人设坊」。先聊，聊完了生成一份完整的草案。你确认后，才正式算作一版。隔天觉得还是上个版本顺眼，就把它换回来。</p>
+      <p>事件和版本保存在本机，可以导出 JSON，也可以备份和恢复整个 SQLite 数据库。若选用线上模型，发给模型的内容仍要经过相应的服务。</p>
+    </section>
+    <div class="project-links">
+      <a href="https://github.com/mrzhsz3210/house-companion">源码与本地启动说明</a>
+      <a href="https://github.com/mrzhsz3210/house-companion/blob/main/src/house/domain/room.py">读小屋的规则</a>
+      <a href="kimi.html">看看心情怎样影响桌宠</a>
+    </div>
+    <a class="back" href="projects.html#companions">← 返回产品与实验</a>
+  </main>
+  <footer class="colophon wrap">
+    <a href="index.html" lang="en">CELE YANG</a>
+    <i aria-hidden="true"></i>
+    <nav aria-label="页脚"><a href="projects.html">产品与实验</a><a href="#main">回到页首 ↑</a></nav>
+  </footer>
+</body>
+</html>
